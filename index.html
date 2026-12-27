@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123b35">
+<title>البوني 2030 | المنصة البلدية</title>
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{--ink:#18312d;--muted:#6c7e79;--green:#14594d;--green2:#1d7664;--gold:#d5a84f;--bg:#f3f6f4;--card:#fff;--line:#e3ebe7;--red:#b74c42;--blue:#356b91;--shadow:0 10px 30px #153d3310}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}
+.top{background:linear-gradient(120deg,#103d35,#1b6557);color:white;padding:22px max(20px,calc((100% - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;gap:13px;align-items:center}.logo{width:48px;height:48px;border:1px solid #ffffff55;border-radius:15px;display:grid;place-items:center;font-size:24px;background:#ffffff12}.brand h1{font-size:21px;margin:0 0 5px}.brand p{margin:0;color:#d5e7e1;font-size:12px}.topmeta{font-size:12px;color:#d5e7e1;text-align:left}
+.wrap{max-width:1180px;margin:24px auto;padding:0 18px}.hero{background:linear-gradient(110deg,#fff,#edf5f1);border:1px solid var(--line);border-radius:22px;padding:25px;display:flex;justify-content:space-between;align-items:center;gap:20px;box-shadow:var(--shadow)}.hero h2{font-size:25px;margin:0 0 9px}.hero p{color:var(--muted);margin:0;line-height:1.8}.tag{background:#e4f1eb;color:#14594d;padding:8px 12px;border-radius:30px;font-size:12px;white-space:nowrap}
+.tabs{display:flex;gap:8px;margin:20px 0;flex-wrap:wrap}.tab{border:1px solid var(--line);background:white;color:var(--ink);border-radius:12px;padding:11px 16px}.tab.active{background:var(--green);color:white;border-color:var(--green)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.stat,.panel,.report{background:var(--card);border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow)}.stat{padding:17px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:27px;margin-top:8px}.panel{padding:21px;margin-bottom:18px}.panel h3{margin:0 0 16px;font-size:18px}.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.field{margin-bottom:14px}.field label{display:block;font-size:13px;font-weight:bold;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;border:1px solid #d7e2dc;border-radius:11px;padding:12px;background:#fbfdfc;color:var(--ink);outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--green2);box-shadow:0 0 0 3px #1d766415}.field textarea{min-height:100px;resize:vertical}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.btn{border:0;background:var(--green);color:#fff;border-radius:11px;padding:12px 17px;font-weight:bold}.btn:hover{background:var(--green2)}.btn.secondary{background:#e9f1ed;color:var(--green)}.btn.gold{background:var(--gold);color:#26352f}.btn.danger{background:#faecea;color:var(--red)}.actions{display:flex;gap:8px;flex-wrap:wrap}.hint{font-size:12px;color:var(--muted);line-height:1.7}.notice{background:#fff8e9;border:1px solid #f1dfb8;color:#725a2b;padding:12px 14px;border-radius:12px;font-size:12px;line-height:1.8;margin-top:12px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.report{padding:16px}.reporttop{display:flex;justify-content:space-between;gap:8px;align-items:center}.report h4{margin:10px 0 7px}.report p{font-size:13px;color:var(--muted);line-height:1.7;margin:5px 0}.status{font-size:11px;border-radius:20px;padding:6px 9px;background:#edf1ef;color:#53655f;white-space:nowrap}.s-new{background:#eaf2fa;color:#356b91}.s-progress{background:#fff3dd;color:#92651b}.s-done{background:#e4f3e9;color:#287047}.empty{padding:28px;text-align:center;color:var(--muted);border:1px dashed #cbd9d2;border-radius:14px}
+.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:650px}th,td{text-align:right;padding:12px;border-bottom:1px solid var(--line);font-size:13px}th{color:var(--muted);font-weight:bold;background:#f8faf9}td select{padding:7px;border:1px solid var(--line);border-radius:8px}
+footer{max-width:1180px;margin:25px auto;padding:18px;color:var(--muted);font-size:11px;text-align:center;border-top:1px solid var(--line)}
+.hidden{display:none!important}.preview{max-width:100%;max-height:170px;border-radius:10px;margin-top:8px}.maplink{color:var(--green);font-weight:bold;text-decoration:none}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.hero{align-items:flex-start;flex-direction:column}.topmeta{text-align:right}.row{grid-template-columns:1fr}.wrap{margin:16px auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand"><div class="logo">🏛️</div><div><h1>البوني 2030</h1><p>منصة رقمية لخدمة المواطن وتطوير البلدية</p></div></div><div class="topmeta">مبادرة مستقلة<br><b>زاوي محمد الشريف</b></div></header>
+<main class="wrap">
+<section class="hero"><div><h2>بلدية أقرب إلى المواطن</h2><p>فضاء تجريبي للتبليغ عن الانشغالات المحلية، متابعة المعالجة، وتنظيم العمل الإداري.</p></div><span class="tag">الإصدار التجريبي 0.1</span></section>
+<nav class="tabs"><button class="tab active" data-view="citizen">فضاء المواطن</button><button class="tab" data-view="tracking">متابعة البلاغات</button><button class="tab" data-view="admin">لوحة الإدارة</button></nav>
+<section id="citizen">
+<div class="stats" id="citizenStats"></div>
+<div class="grid2">
+<div class="panel"><h3>إرسال بلاغ جديد</h3>
+<form id="reportForm">
+<div class="row"><div class="field"><label for="category">نوع الانشغال *</label><select id="category" required><option value="">اختر التصنيف</option><option>النظافة والنفايات</option><option>الإنارة العمومية</option><option>الطرقات والأرصفة</option><option>التسربات والمياه</option><option>المساحات الخضراء</option><option>النقل والمرور</option><option>مرافق عمومية</option><option>اقتراح أو انشغال آخر</option></select></div>
+<div class="field"><label for="district">الحي أو المنطقة *</label><input id="district" required placeholder="مثال: البوني مركز، بوسدرة..."></div></div>
+<div class="field"><label for="description">وصف الانشغال *</label><textarea id="description" required maxlength="700" placeholder="اشرح المشكلة ومكانها بدقة..."></textarea></div>
+<div class="row"><div class="field"><label for="photo">إرفاق صورة (اختياري)</label><input id="photo" type="file" accept="image/*"><img id="preview" class="preview hidden"></div>
+<div class="field"><label>الموقع الجغرافي</label><button type="button" class="btn secondary" id="locate">تحديد موقعي</button><p class="hint" id="locText">لم يتم تحديد الموقع بعد.</p></div></div>
+<button class="btn" type="submit">إرسال البلاغ التجريبي</button>
+<div class="notice">تنبيه: هذه نسخة تجريبية تحفظ البيانات على الجهاز الحالي فقط. لا تُرسل البلاغات فعلياً إلى البلدية ولا تتضمن بعد خادماً مركزياً أو حسابات موثقة.</div>
+</form></div>
+<div class="panel"><h3>كيف تعمل الخدمة؟</h3>
+<div class="report"><b>01 — تسجيل الانشغال</b><p>يختار المواطن التصنيف والحي ويصف المشكلة، ويمكنه إرفاق صورة وموقع.</p></div><br>
+<div class="report"><b>02 — رقم متابعة</b><p>يحصل كل بلاغ على رقم مرجعي لتسهيل الرجوع إليه في النسخة التجريبية.</p></div><br>
+<div class="report"><b>03 — المعالجة الإدارية</b><p>تتيح لوحة الإدارة التجريبية تصنيف البلاغات وتحديث حالتها وتصدير سجلها.</p></div>
+</div></div></section>
+<section id="tracking" class="hidden"><div class="panel"><h3>سجل البلاغات</h3><div class="field"><input id="searchTrack" placeholder="ابحث بالرقم المرجعي أو الحي أو نوع البلاغ..."></div><div id="trackingList" class="cards"></div></div></section>
+<section id="admin" class="hidden"><div class="panel"><div class="reporttop"><h3>لوحة متابعة الإدارة</h3><button class="btn secondary" id="export">تصدير CSV</button></div>
+<div class="notice">وضع العرض التجريبي: لا توجد مصادقة دخول أو صلاحيات حقيقية في هذه النسخة. لا تستخدم بيانات شخصية أو حساسة.</div>
+<div class="stats" id="adminStats"></div><div class="tablewrap"><table><thead><tr><th>الرقم</th><th>التصنيف</th><th>المنطقة</th><th>تاريخ التسجيل</th><th>الحالة</th></tr></thead><tbody id="adminRows"></tbody></table></div></div></section>
+</main>
+<footer>البوني 2030 © 2026 — مبادرة مستقلة لصاحبها زاوي محمد الشريف | نسخة أولية للاختبار والتطوير</footer>
+<script>
+const KEY='albouni2030_reports_v1';let reports=JSON.parse(localStorage.getItem(KEY)||'[]');let coords=null,photoData='';
+const $=id=>document.getElementById(id);
+const save=()=>localStorage.setItem(KEY,JSON.stringify(reports));
+const dateText=d=>new Date(d).toLocaleString('ar-DZ');
+const statusLabel=s=>s==='progress'?'قيد المعالجة':s==='done'?'تمت المعالجة':'جديد';
+const statusClass=s=>s==='progress'?'s-progress':s==='done'?'s-done':'s-new';
+function stats(target){let total=reports.length,progress=reports.filter(x=>x.status==='progress').length,done=reports.filter(x=>x.status==='done').length,n=total-progress-done;$(target).innerHTML=[['إجمالي البلاغات',total],['جديدة',n],['قيد المعالجة',progress],['تمت المعالجة',done]].map(x=>`<div class="stat"><small>${x[0]}</small><strong>${x[1]}</strong></div>`).join('')}
+function card(r){return `<article class="report"><div class="reporttop"><span class="hint">${r.id}</span><span class="status ${statusClass(r.status)}">${statusLabel(r.status)}</span></div><h4>${esc(r.category)} — ${esc(r.district)}</h4><p>${esc(r.description)}</p><p>تاريخ التسجيل: ${dateText(r.created)}</p>${r.lat?`<a class="maplink" target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${r.lat}&mlon=${r.lon}#map=17/${r.lat}/${r.lon}">عرض الموقع على الخريطة ↗</a>`:''}${r.photo?`<p><a class="maplink" href="${r.photo}" target="_blank">عرض الصورة المرفقة</a></p>`:''}</article>`}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){stats('citizenStats');stats('adminStats');let q=($('searchTrack')?.value||'').trim().toLowerCase();let filtered=reports.filter(r=>[r.id,r.category,r.district,r.description].join(' ').toLowerCase().includes(q));$('trackingList').innerHTML=filtered.length?filtered.slice().reverse().map(card).join(''):'<div class="empty">لا توجد بلاغات مطابقة حتى الآن.</div>';
+$('adminRows').innerHTML=reports.length?reports.slice().reverse().map(r=>`<tr><td>${r.id}</td><td>${esc(r.category)}</td><td>${esc(r.district)}</td><td>${dateText(r.created)}</td><td><select data-id="${r.id}" class="statusSelect"><option value="new" ${r.status==='new'?'selected':''}>جديد</option><option value="progress" ${r.status==='progress'?'selected':''}>قيد المعالجة</option><option value="done" ${r.status==='done'?'selected':''}>تمت المعالجة</option></select></td></tr>`).join(''):'<tr><td colspan="5">لا توجد بلاغات مسجلة.</td></tr>'}
+document.querySelectorAll('.statusSelect').forEach(s=>s.addEventListener('change',()=>{let r=reports.find(x=>x.id===s.dataset.id);if(r){r.status=s.value;save();render()}}))}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));['citizen','tracking','admin'].forEach(v=>$(v).classList.toggle('hidden',v!==b.dataset.view));if(b.dataset.view==='tracking'||b.dataset.view==='admin')render()}));
+$('locate').onclick=()=>{if(!navigator.geolocation){$('locText').textContent='خدمة تحديد الموقع غير مدعومة.';return}navigator.geolocation.getCurrentPosition(p=>{coords={lat:p.coords.latitude.toFixed(6),lon:p.coords.longitude.toFixed(6)};$('locText').textContent='تم تحديد الموقع بنجاح.'},()=>{$('locText').textContent='تعذر تحديد الموقع. تحقق من إذن الموقع.'},{enableHighAccuracy:true,timeout:10000})};
+$('photo').onchange=e=>{let f=e.target.files[0];if(!f){photoData='';return}if(f.size>1200000){alert('حجم الصورة كبير. اختر صورة أقل من 1.2 ميغابايت.');e.target.value='';return}let rd=new FileReader();rd.onload=()=>{photoData=rd.result;$('preview').src=photoData;$('preview').classList.remove('hidden')};rd.readAsDataURL(f)};
+$('reportForm').onsubmit=e=>{e.preventDefault();let id='B2030-'+Date.now().toString().slice(-8);reports.push({id,category:$('category').value,district:$('district').value.trim(),description:$('description').value.trim(),created:new Date().toISOString(),status:'new',lat:coords?.lat||null,lon:coords?.lon||null,photo:photoData});save();e.target.reset();coords=null;photoData='';$('preview').classList.add('hidden');$('locText').textContent='لم يتم تحديد الموقع بعد.';render();alert('تم تسجيل البلاغ في هذا الجهاز. الرقم المرجعي: '+id)};
+$('searchTrack').oninput=render;
+$('export').onclick=()=>{let rows=[['الرقم','التصنيف','المنطقة','الوصف','التاريخ','الحالة'],...reports.map(r=>[r.id,r.category,r.district,r.description,dateText(r.created),statusLabel(r.status)])];let csv='\\uFEFF'+rows.map(row=>row.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download='albouni2030-reports.csv';a.click();URL.revokeObjectURL(a.href)};
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+render();
+</script></body></html>
